@@ -1,0 +1,1 @@
+I put my GSMG puzzle chain notes on GitHub. The repo links the original puzzle and verifies the prize output and separate halving output. Here’s the public evidence:

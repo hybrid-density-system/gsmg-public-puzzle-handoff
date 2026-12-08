@@ -1,0 +1,67 @@
+{
+  "title": "GSMG public puzzle and chain evidence",
+  "observed_at_utc": "2026-12-08T18:22:40Z",
+  "network": "Bitcoin mainnet",
+  "original_puzzle_url": "https://gsmg.io/puzzle",
+  "public_puzzle_archive": "https://gsmg-archive.org/",
+  "scope": "Public address and transaction evidence. The halving transfer recipient has a separate role. Address balances are observations, and a confirmed spend establishes that the output was spent.",
+  "addresses": [
+    {
+      "role": "original_published_prize_address",
+      "address": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+      "confirmed_utxo_count": 133,
+      "confirmed_balance_sats": 125659880,
+      "source": "https://blockstream.info/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe"
+    },
+    {
+      "role": "halving_transfer_recipient",
+      "address": "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa",
+      "confirmed_utxo_count": 46,
+      "confirmed_balance_sats": 375057193,
+      "source": "https://blockstream.info/address/17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+    }
+  ],
+  "transactions": [
+    {
+      "txid": "2aa9a4a90be819d5122d70c993280785a0508f163521e7b38cebb4db0b071b13",
+      "block_height": 630001,
+      "transaction_source": "https://blockstream.info/tx/2aa9a4a90be819d5122d70c993280785a0508f163521e7b38cebb4db0b071b13",
+      "outputs": [
+        {
+          "vout": 0,
+          "address": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+          "value_sats": 249815966,
+          "script_type": "p2pkh"
+        },
+        {
+          "vout": 1,
+          "address": "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa",
+          "value_sats": 250000000,
+          "script_type": "p2pkh"
+        }
+      ]
+    },
+    {
+      "txid": "88cdb3cdca12b471551b1b26188508a14ca5fd8a415223ffb7c190381c9b9df3",
+      "block_height": 840725,
+      "transaction_source": "https://blockstream.info/tx/88cdb3cdca12b471551b1b26188508a14ca5fd8a415223ffb7c190381c9b9df3",
+      "outputs": [
+        {
+          "vout": 0,
+          "address": "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa",
+          "value_sats": 125000000,
+          "script_type": "p2pkh",
+          "spent_at_observation": false
+        },
+        {
+          "vout": 1,
+          "address": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+          "value_sats": 125324300,
+          "script_type": "p2pkh",
+          "spent_at_observation": false
+        }
+      ],
+      "spend_status_source": "https://mempool.space/tx/88cdb3cdca12b471551b1b26188508a14ca5fd8a415223ffb7c190381c9b9df3"
+    }
+  ]
+}
