@@ -19,6 +19,10 @@ GSMG published the [original puzzle](https://gsmg.io/puzzle). The [public archiv
 - [Separate halving recipient](https://blockstream.info/address/17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa): 46 confirmed unspent outputs totaling **3.75057193 BTC**.
 - [Earlier split transaction](https://blockstream.info/tx/2aa9a4a90be819d5122d70c993280785a0508f163521e7b38cebb4db0b071b13) at block 630001.
 
+## October 29 address receipt
+
+The saved receipt records **57.69102967 BTC confirmed** at a separate public Bitcoin address on October 29, 2026. [57 BTC address receipt](57_BTC_ADDRESS_RECEIPT_20261029.md)
+
 ## Files
 
 - [GSMG walkthrough PDF](output/pdf/GSMG_Visual_Source_Walk_Public.pdf) with Ara’s 21 steps in source order, artwork observations, and public transaction evidence.
