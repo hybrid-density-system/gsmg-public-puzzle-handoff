@@ -21,6 +21,7 @@ GSMG published the [original puzzle](https://gsmg.io/puzzle). The [public archiv
 
 ## Files
 
+- [GSMG walkthrough PDF](output/pdf/GSMG_Visual_Source_Walk_Public.pdf) with Ara’s 21 steps in source order, artwork observations, and public transaction evidence.
 - [Chain evidence JSON](chain_evidence.json) with exact output indexes, balances, and source links.
 - [Public ZIP](GSMG_PUBLIC_PUZZLE_HANDOFF_20261208.zip) with the snapshot and its file checksums.
 - [Short post text](POST_TEXT.txt) for sharing this repository.
